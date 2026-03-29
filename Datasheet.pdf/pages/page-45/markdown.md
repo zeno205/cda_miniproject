@@ -1,0 +1,38 @@
+A
+
+Aptina
+
+IMAGING
+
+MT9T031: 1/2-Inch 3-Mp Digital Image Sensor
+
+Electrical Specifications
+
+![img-22.jpeg](img-22.jpeg)
+Figure 25: 48-Pin CLCC
+Unit Top View
+
+![img-23.jpeg](img-23.jpeg)
+Unit Bottom View
+
+![img-24.jpeg](img-24.jpeg)
+Unit Side View
+
+# NOTE:
+
+1. ALL EXPOSED METALLIZED AREA SHALL BE GOLD PLATED 60 MICRO INCHES MIN. THK. OVER NICKEL PLATED UNLESS OTHERWISE SPECIFIED IN PURCHASE ORDER.
+2. SEAL AREA AND DIE ATTACH AREA SHALL BE WITHOUT METALLIZATION.
+3. DIE PLACEMENT ACCURACY = ±0.125mm
+4. WAFER THICKNESS = 0.675mm (26.57 mil).
+5. EPOXY THICKNESS FOR DIE ATTACHMENT IS 0.025~0.050mm
+6. GLASS TRANSMITANCE &gt;=90%.
+7. GLASS TILT = 0.10mm MAX.
+8. DIE LOCATION : DIE CENTER AIMS AT PACKAGE CENTER.
+
+Note: All dimensions in millimeters.
+
+PDF: 3682685119/Source: 9830567334
+
+MT9T031_DS - Rev.E 5/11 EN
+
+©2006 Aptina Imaging Corporation All rights reserved.
